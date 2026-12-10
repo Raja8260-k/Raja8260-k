@@ -137,3 +137,42 @@
 - Business Intelligence
 - Medallion Architecture
 - Data Visualization
+
+---
+
+# 🚀 Featured Projects
+
+### 📊 1. Denis Sales Analytics & Azure Data Pipeline
+
+An end-to-end data analytics and business intelligence solution designed to transform data from multiple sources into meaningful business insights.
+
+**Key Implementations:**
+- Built data ingestion pipelines using Azure Data Factory.
+- Integrated JSON, CSV, Excel, and on-premises MySQL data sources.
+- Implemented Bronze, Silver, and Gold Medallion Architecture using ADLS Gen2.
+- Performed data transformation and standardization.
+- Loaded consolidated analytical data into Azure SQL Database.
+- Developed interactive Power BI reports and dashboards.
+- Implemented data modeling, DAX measures, and Power BI Service features.
+
+**Technologies:** Azure Data Factory | ADLS Gen2 | Azure SQL Database | Power BI | DAX | SQL
+
+🔗 **[View Project Repository](https://github.com/Raja8260-k/denis-sales-analytics-powerbi-azure)**
+
+---
+
+### 🗄️ 2. BoxOffice SQL Data Analysis
+
+A MySQL-based data analytics project focused on exploring movie industry datasets and solving business-oriented analytical questions using SQL.
+
+**Key Implementations:**
+- Worked with multiple datasets covering movies, directors, genres, and languages.
+- Performed data cleaning and validation.
+- Used SQL joins, aggregations, subqueries, and CTEs.
+- Applied window functions for ranking and analytical calculations.
+- Developed stored procedures.
+- Analyzed industry trends and Year-over-Year growth.
+
+**Technologies:** MySQL | SQL | CTEs | Joins | Window Functions | Stored Procedures
+
+🔗 **[View Project Repository](https://github.com/Raja8260-k/BoxOffice-SQL-Data-Analysis)**
