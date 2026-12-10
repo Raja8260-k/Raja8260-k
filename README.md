@@ -196,6 +196,9 @@ A MySQL-based data analytics project focused on exploring movie industry dataset
 
 ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Raja8260-k&theme=tokyonight)
 
-## 🏆 GitHub Trophies
+## 📬 Connect With Me
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Raja8260-k&theme=tokyonight&no-frame=true&row=1&column=6)
+- 📧 Email: rajapalei17@gmail.com
+- 💼 LinkedIn: [Raja Palei](https://www.linkedin.com/in/raja-palei)
+- 💻 GitHub: [Raja8260-k](https://github.com/Raja8260-k)
+- 📸 Instagram: [Instagram Profile](https://www.instagram.com/palei3858/)
