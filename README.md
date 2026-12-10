@@ -176,3 +176,15 @@ A MySQL-based data analytics project focused on exploring movie industry dataset
 **Technologies:** MySQL | SQL | CTEs | Joins | Window Functions | Stored Procedures
 
 🔗 **[View Project Repository](https://github.com/Raja8260-k/BoxOffice-SQL-Data-Analysis)**
+
+## 📸 Project Screenshots
+
+### Denis Sales Analytics & Azure Data Pipeline
+
+![Screenshot 1](assets/screenshot1.png)
+
+![Screenshot 2](assets/screenshot2.png)
+
+![Screenshot 3](assets/screenshot3.png)
+
+![Screenshot 4](assets/screenshot4.png)
