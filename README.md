@@ -195,3 +195,7 @@ A MySQL-based data analytics project focused on exploring movie industry dataset
 ## 💻 Most Used Languages
 
 ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Raja8260-k&theme=tokyonight)
+
+## 🏆 GitHub Trophies
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Raja8260-k&theme=tokyonight&no-frame=true&row=1&column=6)
