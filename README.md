@@ -20,8 +20,6 @@
 
 🤝 **Open to:** Collaborating on Data Analytics and Business Intelligence projects.
 
-📫 **Email:** rajapalei17@gmail.com
-
 ---
 
 ## 🌐 Connect With Me
