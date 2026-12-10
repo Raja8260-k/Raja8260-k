@@ -190,6 +190,6 @@ A MySQL-based data analytics project focused on exploring movie industry dataset
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Raja8260-k&show_icons=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Raja8260-k&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Raja8260-k&layout=compact)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Raja8260-k&layout=compact&theme=tokyonight)
