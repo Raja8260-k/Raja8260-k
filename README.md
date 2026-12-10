@@ -179,12 +179,14 @@ A MySQL-based data analytics project focused on exploring movie industry dataset
 
 ## 📸 Project Screenshots
 
-### Denis Sales Analytics & Azure Data Pipeline
+### 1. Executive QBR Dashboard
+![Executive QBR Dashboard](assets/Executive-QBR-Dashboard%20(1).png)
 
-![Screenshot 1](assets/screenshot1.png)
+### 2. Monthly MBR Dashboard
+![Monthly MBR Dashboard](assets/Monthly-MBR-Dashboard.png)
 
-![Screenshot 2](assets/screenshot2.png)
+### 3. Product QOQ Dashboard
+![Product QOQ Dashboard](assets/Product-QOQ-Dashboard.png)
 
-![Screenshot 3](assets/screenshot3.png)
-
-![Screenshot 4](assets/screenshot4.png)
+### 4. Solution Architecture
+![Azure Solution Architecture](assets/solution-architecture.png)
