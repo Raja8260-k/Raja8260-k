@@ -190,8 +190,6 @@ A MySQL-based data analytics project focused on exploring movie industry dataset
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Raja8260-k&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Raja8260-k&show_icons=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Raja8260-k&layout=compact&theme=tokyonight)
-### 4. Solution Architecture
-![Azure Solution Architecture](assets/solution-architecture.png)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Raja8260-k&layout=compact)
